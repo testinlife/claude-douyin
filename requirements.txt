@@ -1,0 +1,7 @@
+playwright
+requests
+numpy
+Pillow
+openai
+anthropic
+google-genai
